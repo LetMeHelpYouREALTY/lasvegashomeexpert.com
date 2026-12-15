@@ -251,14 +251,14 @@ export default function Header() {
                     Summerlin
                   </Link>
                   <Link
-                    href="/neighborhoods/henderson"
+                    href="/neighborhoods/henderson-homes"
                     className="block px-4 py-2 text-neutral-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200"
                     onClick={() => handleNavClick('henderson')}
                   >
                     Henderson
                   </Link>
                   <Link
-                    href="/neighborhoods/green-valley"
+                    href="/neighborhoods/green-valley-homes"
                     className="block px-4 py-2 text-neutral-700 hover:bg-primary-50 hover:text-primary-600 transition-colors duration-200"
                     onClick={() => handleNavClick('green_valley')}
                   >
@@ -564,7 +564,7 @@ export default function Header() {
                     Summerlin
                   </Link>
                   <Link
-                    href="/neighborhoods/henderson"
+                    href="/neighborhoods/henderson-homes"
                     className="block text-neutral-700 hover:text-primary-600 transition-colors duration-200"
                     onClick={() => {
                       handleNavClick('henderson');
@@ -574,7 +574,7 @@ export default function Header() {
                     Henderson
                   </Link>
                   <Link
-                    href="/neighborhoods/green-valley"
+                    href="/neighborhoods/green-valley-homes"
                     className="block text-neutral-700 hover:text-primary-600 transition-colors duration-200"
                     onClick={() => {
                       handleNavClick('green_valley');

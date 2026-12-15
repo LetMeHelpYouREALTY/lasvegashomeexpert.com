@@ -51,7 +51,7 @@ export default function SitemapPage() {
   const educationalPages = [
     {
       title: 'Buying Guide',
-      path: '/buying-guide',
+      path: '/buying-guide-las-vegas',
       description: 'Complete guide to buying a home in Las Vegas',
     },
     {
