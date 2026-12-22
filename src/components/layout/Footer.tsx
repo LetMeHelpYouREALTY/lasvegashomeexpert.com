@@ -166,6 +166,9 @@ export default function Footer() {
               </Link>
             </div>
           </div>
+          <p className="text-primary-200 text-sm mt-4 text-center md:text-left">
+            Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC
+          </p>
         </div>
       </div>
     </footer>
