@@ -7,8 +7,8 @@ import {
 } from "@/components/sections/FeaturedListing";
 
 const l = FEATURED_LISTING;
-const title = `${l.address}, ${l.city} ${l.zip} | ${l.price} | Pool, No HOA, Owned Solar`;
-const description = `${l.beds} bed, ${l.baths} bath, ${l.sqft} sq ft two-story home in ${l.city} ${l.zip} with a private pool, no HOA dues, and owned solar. Listed at ${l.price}. MLS #${l.mlsNumber}.`;
+const title = `${l.address}, ${l.city} ${l.zip} | Sold for ${l.soldPrice} | Pool, No HOA, Owned Solar`;
+const description = `${l.beds} bed, ${l.baths} bath, ${l.sqft} sq ft two-story home in ${l.city} ${l.zip} with a private pool, no HOA dues, and owned solar. Sold for ${l.soldPrice} on ${l.soldDateLabel}. MLS #${l.mlsNumber}.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },

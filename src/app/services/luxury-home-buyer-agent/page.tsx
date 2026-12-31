@@ -124,7 +124,7 @@ export default function LuxuryHomeBuyerAgentPage() {
               <p className="text-xl font-semibold mb-2">
                 Why Choose Dr. Jan Duffy as Your Luxury Buyer Agent?
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-lg">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
                   <span>Exclusive Off-Market Access</span>
@@ -132,10 +132,6 @@ export default function LuxuryHomeBuyerAgentPage() {
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
                   <span>Negotiate Below Market Value</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <span className="text-accent-success">✓</span>
-                  <span>95% Success Rate</span>
                 </div>
               </div>
             </div>
@@ -284,49 +280,11 @@ export default function LuxuryHomeBuyerAgentPage() {
           >
             <h2 className="text-4xl font-bold text-primary-900 mb-4">What Our Luxury Buyers Say</h2>
             <p className="text-xl text-neutral-600">
-              Real testimonials from satisfied luxury home buyers
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="underline">
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
             </p>
           </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <motion.div
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: '-100px' }}
-              transition={{ duration: 0.8 }}
-              className="bg-white rounded-2xl p-8 shadow-xl"
-            >
-              <div className="text-2xl mb-4">⭐⭐⭐⭐⭐</div>
-              <blockquote className="text-lg text-neutral-700 mb-6 italic">
-                "Dr. Jan found us our dream home in Red Rock Country Club in just 3 weeks. Her
-                market knowledge and negotiation skills saved us over $200,000!"
-              </blockquote>
-              <div className="text-center">
-                <p className="font-bold text-primary-900">Sarah & Michael Chen</p>
-                <p className="text-neutral-600">Red Rock Country Club Buyers</p>
-                <p className="text-accent-success font-bold">$2.1M Purchase</p>
-              </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true, margin: '-100px' }}
-              transition={{ duration: 0.8 }}
-              className="bg-white rounded-2xl p-8 shadow-xl"
-            >
-              <div className="text-2xl mb-4">⭐⭐⭐⭐⭐</div>
-              <blockquote className="text-lg text-neutral-700 mb-6 italic">
-                "Dr. Jan's exclusive access to off-market properties gave us the edge we needed. We
-                got our home before it even hit the market!"
-              </blockquote>
-              <div className="text-center">
-                <p className="font-bold text-primary-900">David Rodriguez</p>
-                <p className="text-neutral-600">The Ridges Buyer</p>
-                <p className="text-accent-success font-bold">$1.8M Purchase</p>
-              </div>
-            </motion.div>
-          </div>
         </div>
       </section>
 

@@ -24,12 +24,6 @@ export default function AboutDrJanDuffyPage() {
 
   const achievements = [
     {
-      achievement: '500+ Families Helped',
-      description: 'Successfully guided over 500 families through their real estate journey',
-      icon: '🏠',
-      year: '2024',
-    },
-    {
       achievement: '15+ Years Experience',
       description: 'Over 15 years of dedicated service in Las Vegas real estate',
       icon: '⏰',
@@ -37,15 +31,9 @@ export default function AboutDrJanDuffyPage() {
     },
     {
       achievement: '4.9★ on Realtor.com (51 reviews, December 2026)',
-      description: 'Consistently ranked in the top 1% of real estate agents',
+      description: 'Client reviews on Realtor.com',
       icon: '🏆',
       year: '2024',
-    },
-    {
-      achievement: '5-Star Reviews',
-      description: 'Maintains perfect 5-star rating from satisfied clients',
-      icon: '⭐',
-      year: 'Ongoing',
     },
   ];
 
@@ -73,30 +61,6 @@ export default function AboutDrJanDuffyPage() {
       description: 'Comprehensive relocation support for families and professionals',
       icon: '🚚',
       experience: '8+ years',
-    },
-  ];
-
-  const testimonials = [
-    {
-      name: 'Sarah & Mike Johnson',
-      location: 'Summerlin',
-      text: 'Dr. Jan Duffy made our home buying experience absolutely seamless. Her knowledge of the Las Vegas market is unmatched, and she truly cares about her clients.',
-      rating: 5,
-      type: 'Buyer',
-    },
-    {
-      name: 'David Chen',
-      location: 'Southern Highlands',
-      text: 'Selling our home with Dr. Duffy was the best decision we made. She got us 15% above asking price and the whole process was smooth and professional.',
-      rating: 5,
-      type: 'Seller',
-    },
-    {
-      name: 'Maria Rodriguez',
-      location: 'Tournament Hills',
-      text: 'As first-time buyers, we were nervous about the process. Dr. Duffy guided us every step of the way and found us the perfect home in our dream neighborhood.',
-      rating: 5,
-      type: 'Buyer',
     },
   ];
 
@@ -147,8 +111,6 @@ export default function AboutDrJanDuffyPage() {
                 <span className="text-2xl">🏆</span>
                 <span className="font-semibold">4.9★ on Realtor.com (51 reviews, December 2026)</span>
                 <span className="text-primary-200">|</span>
-                <span className="font-semibold">500+ Families Helped</span>
-                <span className="text-primary-200">|</span>
                 <span className="font-semibold">15+ Years Experience</span>
               </div>
             </div>
@@ -166,7 +128,7 @@ export default function AboutDrJanDuffyPage() {
               <p className="text-xl font-semibold mb-4">
                 Your Trusted Partner in Las Vegas Real Estate
               </p>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-lg">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
                   <span>Ph.D. in Business</span>
@@ -174,10 +136,6 @@ export default function AboutDrJanDuffyPage() {
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
                   <span>4.9★ on Realtor.com (51 reviews, December 2026)</span>
-                </div>
-                <div className="flex items-center space-x-3">
-                  <span className="text-accent-success">✓</span>
-                  <span>500+ Families Helped</span>
                 </div>
               </div>
             </div>
@@ -226,8 +184,7 @@ export default function AboutDrJanDuffyPage() {
               <p className="text-lg text-neutral-600 mb-6">
                 Her deep understanding of the Las Vegas market, combined with her commitment to
                 exceptional client service, has made her one of the most trusted names in local real
-                estate. Dr. Duffy has successfully guided over 500 families through their real
-                estate journey, earning her a place in the top 1% of real estate producers.
+                estate.
               </p>
               <button
                 type="button"
@@ -382,36 +339,11 @@ export default function AboutDrJanDuffyPage() {
           >
             <h2 className="text-4xl font-bold text-primary-900 mb-4">What Our Clients Say</h2>
             <p className="text-xl text-neutral-600">
-              Real feedback from satisfied clients across Las Vegas
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="underline">
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
             </p>
           </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {testimonials.map((testimonial, index) => (
-              <motion.div
-                key={testimonial.name}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
-                transition={{ duration: 0.8, delay: index * 0.2 }}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300"
-              >
-                <div className="flex items-center mb-4">
-                  <div className="flex text-yellow-400">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <span key={i}>⭐</span>
-                    ))}
-                  </div>
-                  <span className="ml-2 text-xs text-neutral-500">{testimonial.type}</span>
-                </div>
-                <p className="text-neutral-600 mb-4 italic">"{testimonial.text}"</p>
-                <div>
-                  <div className="font-semibold text-primary-900">{testimonial.name}</div>
-                  <div className="text-sm text-neutral-500">{testimonial.location}</div>
-                </div>
-              </motion.div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -533,10 +465,8 @@ export default function AboutDrJanDuffyPage() {
               <h3 className="text-2xl font-bold text-primary-900 mb-6">Track Record of Success</h3>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
                 Dr. Duffy's accomplishments speak to her effectiveness as a real estate
-                professional. With over 500 successful transactions representing more than $180
-                million in sales volume, she has established herself as one of Las Vegas's top real
-                estate agents. Her consistent performance has earned recognition as a top 1%
-                producer with Berkshire Hathaway HomeServices Nevada Properties.
+                professional. With more than $180 million in sales volume, she has built a long track
+                record in Las Vegas real estate.
               </p>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
                 Her success is reflected in client satisfaction, with a 4.9★ rating from 51 Realtor.com
@@ -659,7 +589,7 @@ export default function AboutDrJanDuffyPage() {
                 successfully.
               </p>
               <p className="text-neutral-600 leading-relaxed">
-                Her track record of 500+ successful transactions and $180M+ in sales volume
+                Her track record of $180M+ in sales volume
                 demonstrates her ability to deliver results consistently. This results-driven
                 approach ensures clients achieve their real estate goals while receiving exceptional
                 service throughout the process.

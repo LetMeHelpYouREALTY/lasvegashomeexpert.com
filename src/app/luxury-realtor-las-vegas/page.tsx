@@ -21,8 +21,12 @@ export default function LuxuryRealtorPage() {
               <div className="text-white text-lg">Total Sales Volume</div>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 border border-white/20">
-              <div className="text-4xl font-bold text-amber-400 mb-2">127</div>
-              <div className="text-white text-lg">Five-Star Reviews</div>
+              <div className="text-4xl font-bold text-amber-400 mb-2">4.9</div>
+              <div className="text-white text-lg">
+                <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="underline">
+                  Realtor.com (51 reviews, December 2026)
+                </a>
+              </div>
             </div>
             <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 border border-white/20">
               <div className="text-4xl font-bold text-amber-400 mb-2">15+</div>
@@ -119,43 +123,11 @@ export default function LuxuryRealtorPage() {
             What Luxury Home Buyers Say About Dr. Jan Duffy
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className="bg-white rounded-lg p-8 shadow-lg">
-              <div className="flex items-center mb-4">
-                <span className="text-2xl text-amber-400">⭐⭐⭐⭐⭐</span>
-              </div>
-              <p className="text-slate-700 mb-6 italic">
-                "Dr. Duffy helped us find our dream home in Red Rock Country Club. Her expertise in
-                luxury real estate is unmatched. She understood exactly what we were looking for and
-                delivered beyond our expectations."
-              </p>
-              <div className="font-semibold text-slate-800">- Sarah M., Red Rock Country Club</div>
-            </div>
-
-            <div className="bg-white rounded-lg p-8 shadow-lg">
-              <div className="flex items-center mb-4">
-                <span className="text-2xl text-amber-400">⭐⭐⭐⭐⭐</span>
-              </div>
-              <p className="text-slate-700 mb-6 italic">
-                "As a luxury home seller, Dr. Jan's marketing strategy and network of high-net-worth
-                buyers resulted in a sale above asking price in just 21 days. Her professionalism is
-                exceptional."
-              </p>
-              <div className="font-semibold text-slate-800">- Michael R., The Ridges Summerlin</div>
-            </div>
-
-            <div className="bg-white rounded-lg p-8 shadow-lg">
-              <div className="flex items-center mb-4">
-                <span className="text-2xl text-amber-400">⭐⭐⭐⭐⭐</span>
-              </div>
-              <p className="text-slate-700 mb-6 italic">
-                "Dr. Duffy's knowledge of MacDonald Highlands and the Henderson luxury market is
-                incredible. She found us a property that perfectly matched our lifestyle and
-                investment goals."
-              </p>
-              <div className="font-semibold text-slate-800">- Jennifer L., MacDonald Highlands</div>
-            </div>
-          </div>
+          <p className="text-center text-lg text-slate-700">
+            <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 underline">
+              Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+            </a>
+          </p>
         </div>
       </section>
 
@@ -199,7 +171,9 @@ export default function LuxuryRealtorPage() {
                   <div>
                     <h4 className="font-semibold text-slate-800">4.9★ on Realtor.com (51 reviews, December 2026)</h4>
                     <p className="text-slate-600">
-                      Consistently ranked among Berkshire Hathaway's top performers
+                      <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="underline">
+                        Read her client reviews on Realtor.com
+                      </a>
                     </p>
                   </div>
                 </div>
@@ -297,7 +271,7 @@ export default function LuxuryRealtorPage() {
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 Dr. Jan Duffy has established herself as Las Vegas's premier luxury realtor through
                 over 15 years of dedicated service and exceptional results. With more than $180
-                million in luxury sales volume and 500+ successful transactions, she has proven her
+                million in luxury sales volume, she has proven her
                 ability to navigate the complexities of high-end real estate transactions while
                 delivering outstanding outcomes for clients.
               </p>

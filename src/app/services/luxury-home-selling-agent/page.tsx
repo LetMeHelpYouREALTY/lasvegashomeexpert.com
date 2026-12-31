@@ -60,33 +60,6 @@ export default function LuxuryHomeSellingAgentPage() {
     },
   ];
 
-  const marketInsights = [
-    {
-      metric: 'Average Days on Market',
-      value: '18 Days',
-      trend: '+12% faster than market average',
-      icon: '⚡',
-    },
-    {
-      metric: 'Sale Price vs. List Price',
-      value: '98.5%',
-      trend: '+3.2% above market average',
-      icon: '💰',
-    },
-    {
-      metric: 'Luxury Market Share',
-      value: '23%',
-      trend: 'Dominant market presence',
-      icon: '🏆',
-    },
-    {
-      metric: 'Client Satisfaction',
-      value: '100%',
-      trend: 'Perfect satisfaction score',
-      icon: '⭐',
-    },
-  ];
-
   const sellingProcess = [
     {
       step: '1',
@@ -142,8 +115,6 @@ export default function LuxuryHomeSellingAgentPage() {
             <div className="mb-6">
               <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3 mb-4">
                 <span className="text-2xl">🏆</span>
-                <span className="font-semibold">#1 Luxury Selling Agent</span>
-                <span className="text-primary-200">|</span>
                 <span className="font-semibold">$180M+ in Sales</span>
                 <span className="text-primary-200">|</span>
                 <span className="font-semibold">15+ Years Experience</span>
@@ -232,40 +203,6 @@ export default function LuxuryHomeSellingAgentPage() {
                 <h3 className="text-lg font-bold text-primary-900 mb-2">{service.service}</h3>
                 <p className="text-sm text-neutral-600 mb-3">{service.description}</p>
                 <div className="text-sm font-semibold text-accent-success">{service.value}</div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Market Performance */}
-      <section className="py-16 bg-gradient-to-br from-primary-50 to-neutral-50">
-        <div className="container-responsive">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-100px' }}
-            transition={{ duration: 0.8 }}
-            className="text-center mb-12"
-          >
-            <h2 className="text-4xl font-bold text-primary-900 mb-4">Proven Market Performance</h2>
-            <p className="text-xl text-neutral-600">Results that speak for themselves</p>
-          </motion.div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {marketInsights.map((insight, index) => (
-              <motion.div
-                key={insight.metric}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
-                transition={{ duration: 0.8, delay: index * 0.1 }}
-                className="bg-white rounded-2xl shadow-xl p-6 text-center hover:shadow-2xl transition-all duration-300"
-              >
-                <div className="text-4xl mb-4">{insight.icon}</div>
-                <h3 className="text-lg font-bold text-primary-900 mb-2">{insight.metric}</h3>
-                <div className="text-2xl font-bold text-accent-success mb-2">{insight.value}</div>
-                <p className="text-sm text-neutral-600">{insight.trend}</p>
               </motion.div>
             ))}
           </div>

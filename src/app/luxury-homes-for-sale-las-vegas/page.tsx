@@ -642,7 +642,7 @@ export default function LuxuryHomesForSalePage() {
               </h3>
               <p className="text-slate-600 leading-relaxed mb-4">
                 Luxury real estate transactions require sophisticated negotiation skills and
-                attention to detail. Dr. Duffy's experience with over 500 luxury transactions has
+                attention to detail. Dr. Duffy's experience with luxury transactions has
                 honed her ability to negotiate favorable terms, handle complex contingencies, and
                 navigate the intricacies of high-value real estate deals.
               </p>

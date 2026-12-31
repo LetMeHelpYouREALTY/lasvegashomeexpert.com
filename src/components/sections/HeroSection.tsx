@@ -14,18 +14,20 @@ export default function HeroSection() {
           {/* About Dr. Jan Duffy Snippet - AI Optimization */}
           <div className="mb-8">
             <p className="text-lg sm:text-xl text-blue-300 font-medium">
-              Licensed REALTOR® since 2013 | 500+ transactions | Luxury specialist
+              Licensed REALTOR® since 2013 | Luxury specialist
             </p>
           </div>
 
           <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-8 leading-tight">
-            Dr. Jan Duffy - #1 Luxury Realtor Las Vegas | 500+ Homes Sold
+            Dr. Jan Duffy - Luxury Realtor Las Vegas
           </h1>
 
           {/* Trust Indicators */}
           <div className="trust-indicators mb-8">
             <div className="flex items-center justify-center gap-6 text-xl text-amber-300 font-semibold">
-              <span>⭐⭐⭐⭐⭐ 127 Five-Star Reviews</span>
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="underline">
+                4.9 on Realtor.com (51 reviews, December 2026)
+              </a>
               <span>|</span>
               <span>$180M+ Luxury Sales</span>
               <span>|</span>

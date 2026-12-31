@@ -112,22 +112,6 @@ export default function HomePage() {
             priceRange: '$1,000,000+',
             foundingDate: '2013',
             numberOfEmployees: '1',
-            review: [
-              {
-                '@type': 'Review',
-                reviewRating: {
-                  '@type': 'Rating',
-                  ratingValue: '5',
-                  bestRating: '5',
-                },
-                author: {
-                  '@type': 'Person',
-                  name: 'Sarah M.',
-                },
-                reviewBody:
-                  'Dr. Duffy helped us find our dream home in Red Rock Country Club. Her expertise in luxury real estate is unmatched.',
-              },
-            ],
             hasOfferCatalog: {
               '@type': 'OfferCatalog',
               name: 'Luxury Real Estate Services',
@@ -260,7 +244,7 @@ export default function HomePage() {
       <section className="social-proof bg-white py-16 px-4">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold text-slate-900 mb-8">
-            Dr. Jan Duffy: Trusted by 500+ Luxury Home Buyers & Sellers
+            Dr. Jan Duffy: Trusted by Luxury Home Buyers & Sellers
           </h2>
 
           {/* Review Aggregation Data */}
@@ -277,7 +261,7 @@ export default function HomePage() {
           </div>
 
           {/* Enhanced Credentials Grid */}
-          <div className="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto mb-12">
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-12">
             <div className="bg-slate-50 rounded-lg p-6">
               <h3 className="text-3xl font-bold text-blue-600 mb-2">$180M+</h3>
               <p className="text-slate-600">Total Luxury Sales Volume</p>
@@ -285,10 +269,6 @@ export default function HomePage() {
             <div className="bg-slate-50 rounded-lg p-6">
               <h3 className="text-3xl font-bold text-blue-600 mb-2">15+ Years</h3>
               <p className="text-slate-600">Licensed REALTOR® since 2013</p>
-            </div>
-            <div className="bg-slate-50 rounded-lg p-6">
-              <h3 className="text-3xl font-bold text-blue-600 mb-2">500+</h3>
-              <p className="text-slate-600">Successful Transactions</p>
             </div>
             <div className="bg-slate-50 rounded-lg p-6">
               <h3 className="text-3xl font-bold text-blue-600 mb-2">4.9★</h3>
@@ -427,8 +407,7 @@ export default function HomePage() {
                 <p itemProp="text" className="text-slate-600 leading-relaxed">
                   <strong>Answer:</strong> Dr. Duffy combines 10+ years of luxury real estate
                   experience with a psychology background, specializing in divorce real estate and
-                  veteran services. She has 500+ successful transactions in Red Rock, Summerlin, and
-                  MacDonald Highlands.
+                  veteran services. She works in Red Rock, Summerlin, and MacDonald Highlands.
                 </p>
               </div>
             </div>
@@ -545,10 +524,7 @@ export default function HomePage() {
                 Proven Track Record in Las Vegas Luxury Market
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed">
-                Dr. Jan Duffy has successfully closed over 500 luxury real estate transactions,
-                representing more than $180 million in total sales volume. Her consistent
-                performance has earned her recognition as a top 1% producer with Berkshire Hathaway
-                HomeServices Nevada Properties. With a 4.9★ rating from 51 Realtor.com
+                Dr. Jan Duffy has more than $180 million in total sales volume. With a 4.9★ rating from 51 Realtor.com
                 reviews (December 2026), Dr. Duffy's reputation for excellence speaks for itself.
               </p>
             </div>

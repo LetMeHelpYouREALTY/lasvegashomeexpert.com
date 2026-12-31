@@ -681,11 +681,7 @@ export default function SellingGuidePage() {
                 Proven Track Record of Success
               </h3>
               <p className="text-neutral-600 leading-relaxed mb-4">
-                Dr. Jan Duffy has successfully closed over 500 real estate transactions in Las
-                Vegas, representing more than $180 million in sales volume. Her consistent
-                performance has earned recognition as a top 1% producer with Berkshire Hathaway
-                HomeServices Nevada Properties, demonstrating her ability to achieve exceptional
-                results for sellers.
+                Dr. Jan Duffy has more than $180 million in sales volume in Las Vegas.
               </p>
               <p className="text-neutral-600 leading-relaxed">
                 Her experience spans all types of properties from starter homes to luxury estates,

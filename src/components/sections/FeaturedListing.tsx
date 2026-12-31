@@ -3,6 +3,7 @@
  * full listing page body used by app/listings/9528-rainfall-avenue.
  * Facts come from the RealScout listing page (MLS data). Update FEATURED_LISTING when
  * the listing changes, or set `active: false` to hide the band and the page.
+ * Status: sold. Closed Nov 30, 2026 at $470,000 (MLS #2829192), checked Dec 31, 2026.
  */
 
 export const FEATURED_LISTING = {
@@ -12,8 +13,14 @@ export const FEATURED_LISTING = {
   city: "Las Vegas",
   state: "NV",
   zip: "89147",
+  /** Original list price. The home has sold; see soldPrice. */
   price: "$469,900",
   priceValue: 469900,
+  status: "sold" as "sold" | "for-sale",
+  soldPrice: "$470,000",
+  soldPriceValue: 470000,
+  soldDate: "2026-11-30",
+  soldDateLabel: "Nov 30, 2026",
   beds: 4,
   baths: "2.5",
   sqft: "2,547",
@@ -25,7 +32,7 @@ export const FEATURED_LISTING = {
   summary:
     "Two-story home with a 10.22 kW owned rooftop solar system, quartz kitchen island, gas fireplace, a downstairs bedroom, and an upstairs loft. Two-car garage.",
   description: [
-    "Private in-ground pool, no HOA dues, and owned solar, in 2,547 sq ft for $469,900. There is no association, and the 10.22 kW rooftop system is rated at an estimated 15,700 kWh in its first year.",
+    "Private in-ground pool, no HOA dues, and owned solar, in 2,547 sq ft. There is no association, and the 10.22 kW rooftop system is rated at an estimated 15,700 kWh in its first year.",
     "Step through the arched entry and the ceiling rises two stories, with arched windows pulling in daylight. Wood-look plank flooring leads to a kitchen built around a quartz-topped island, with a gas range, dishwasher, and microwave. A gas fireplace anchors the living and dining area.",
     "The slider opens to the pool, where a tiled water feature runs along the back edge. The covered patio fits a full dining set and a grill, framed by low-care desert landscaping and a block wall.",
     "The downstairs bedroom and three-quarter bath work as a guest room or office. Upstairs, a large loft adds a second living space. The primary suite has a soaking tub, separate shower, and dual sinks. Two-car attached garage, upstairs laundry room, and a newer washer and dryer.",
@@ -52,8 +59,8 @@ export const FEATURED_LISTING = {
   listingOffice: "BHHS Nevada Properties",
   listedDate: "2026-10-29",
   /** Date these facts were last checked against the listing; shown on the page. */
-  updatedDate: "2026-10-29",
-  updatedLabel: "October 29, 2026",
+  updatedDate: "2026-12-31",
+  updatedLabel: "December 31, 2026",
   /** Optional listing photo path in /public, e.g. "/listings/9528-rainfall-avenue.jpg". */
   // Photo approved for website use by the seller. Twilight sky is digitally edited.
   image: "/images/listings/9528-rainfall-avenue/front-exterior-twilight.jpg" as
@@ -72,8 +79,8 @@ export const FEATURED_LISTING = {
 /** Plain-language answers to the questions buyers ask most, each answered from MLS facts. */
 export const FEATURED_LISTING_FAQS = [
   {
-    q: "How much is 9528 Rainfall Avenue?",
-    a: "9528 Rainfall Avenue, Las Vegas, NV 89147 is listed at $469,900 (MLS #2829192), or about $184 per square foot for 2,547 sq ft.",
+    q: "What did 9528 Rainfall Avenue sell for?",
+    a: "9528 Rainfall Avenue, Las Vegas, NV 89147 sold for $470,000 on Nov 30, 2026 (MLS #2829192), about $185 per square foot for 2,547 sq ft. It was listed at $469,900 and sold after 12 days on the market.",
   },
   {
     q: "Does 9528 Rainfall Avenue have HOA dues?",
@@ -100,8 +107,8 @@ export const FEATURED_LISTING_FAQS = [
     a: "The annual property tax listed in the MLS is $2,679.",
   },
   {
-    q: "How do I schedule a showing?",
-    a: "Call Dr. Jan Duffy, the listing agent with BHHS Nevada Properties, at the number on this page.",
+    q: "Is 9528 Rainfall Avenue still for sale?",
+    a: "No. The home sold on Nov 30, 2026. Dr. Jan Duffy of BHHS Nevada Properties was the listing agent.",
   },
 ];
 
@@ -131,19 +138,8 @@ export function featuredListingJsonLd(pageUrl: string) {
     url: pageUrl,
     datePosted: l.listedDate,
     dateModified: l.updatedDate,
+    // Sold Nov 30, 2026: no for-sale Offer markup.
     ...(l.image ? { image: new URL(l.image, pageUrl).href } : {}),
-    offers: {
-      "@type": "Offer",
-      price: l.priceValue,
-      priceCurrency: "USD",
-      availability: "https://schema.org/InStock",
-      businessFunction: "http://purl.org/goodrelations/v1#Sell",
-      offeredBy: {
-        "@type": "RealEstateAgent",
-        name: "Dr. Jan Duffy",
-        parentOrganization: { "@type": "Organization", name: l.listingOffice },
-      },
-    },
     about: {
       "@type": "SingleFamilyResidence",
       address: {
@@ -249,7 +245,7 @@ export default function FeaturedListing({
             </figure>
           ) : null}
           <p className="text-sm font-semibold uppercase tracking-wide text-blue-700">
-            New listing · For sale
+            Sold
           </p>
           <div className="mt-2 flex flex-col gap-2 md:flex-row md:items-baseline md:justify-between">
             <h2
@@ -259,7 +255,7 @@ export default function FeaturedListing({
               {l.address}, {l.city}, {l.state} {l.zip}
             </h2>
             <p className="text-2xl font-bold text-slate-900 md:text-3xl">
-              {l.price}
+              Sold for {l.soldPrice} on {l.soldDateLabel}
             </p>
           </div>
           <Attribution />
@@ -287,7 +283,7 @@ export default function FeaturedListing({
               href={phoneHref}
               className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-900 hover:bg-slate-100"
             >
-              Call Dr. Jan Duffy at {phone} to tour
+              Call Dr. Jan Duffy at {phone}
             </a>
           </div>
           <p className="mt-4 text-xs text-slate-500">
@@ -310,12 +306,14 @@ export function FeaturedListingPageBody({
     <article className="bg-white py-12 md:py-16">
       <div className="container mx-auto max-w-4xl px-4">
         <p className="text-sm font-semibold uppercase tracking-wide text-blue-700">
-          {l.active ? "New listing · For sale" : "No longer available"}
+          {l.active ? "Sold" : "No longer available"}
         </p>
         <h1 className="mt-2 text-3xl font-bold text-slate-900 md:text-4xl">
           {l.address}, {l.city}, {l.state} {l.zip}
         </h1>
-        <p className="mt-2 text-3xl font-bold text-slate-900">{l.price}</p>
+        <p className="mt-2 text-3xl font-bold text-slate-900">
+          Sold for {l.soldPrice} on {l.soldDateLabel}
+        </p>
         <Attribution />
         <p className="mt-1 text-sm text-slate-600">
           Updated <time dateTime={l.updatedDate}>{l.updatedLabel}</time>
@@ -405,7 +403,7 @@ export function FeaturedListingPageBody({
             href={phoneHref}
             className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3 font-semibold text-slate-900 hover:bg-slate-100"
           >
-            Call Dr. Jan Duffy at {phone} to tour
+            Call Dr. Jan Duffy at {phone}
           </a>
         </div>
         <p className="mt-8 text-xs text-slate-500">

@@ -176,8 +176,6 @@ export default function BuyingGuidePage() {
                 <span className="text-2xl">📚</span>
                 <span className="font-semibold">Complete Home Buying Guide</span>
                 <span className="text-primary-200">|</span>
-                <span className="font-semibold">500+ Buyers Helped</span>
-                <span className="text-primary-200">|</span>
                 <span className="font-semibold">15+ Years Experience</span>
               </div>
             </div>

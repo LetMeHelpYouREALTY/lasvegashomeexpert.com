@@ -113,8 +113,6 @@ export default function FirstTimeHomeBuyerPage() {
                 <span className="text-2xl">🎯</span>
                 <span className="font-semibold">First-Time Buyer Specialist</span>
                 <span className="text-primary-200">|</span>
-                <span className="font-semibold">500+ First-Time Buyers Helped</span>
-                <span className="text-primary-200">|</span>
                 <span className="font-semibold">15+ Years Experience</span>
               </div>
             </div>
@@ -133,10 +131,6 @@ export default function FirstTimeHomeBuyerPage() {
                 Why Choose Dr. Jan Duffy for Your First Home?
               </p>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-lg">
-                <div className="flex items-center space-x-3">
-                  <span className="text-accent-success">✓</span>
-                  <span>500+ First-Time Buyers Helped</span>
-                </div>
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
                   <span>Access to Down Payment Programs</span>

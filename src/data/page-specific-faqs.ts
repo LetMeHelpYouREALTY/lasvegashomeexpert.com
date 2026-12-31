@@ -5,7 +5,7 @@ export const homePageFAQs: FAQItem[] = [
   {
     question: 'Who is the Las Vegas home expert?',
     answer:
-      'Dr. Jan Duffy is the Las Vegas home expert, a REALTOR® specializing in luxury real estate since 2013. With over 500 successful transactions in premium neighborhoods like Red Rock Country Club, Summerlin, and MacDonald Highlands, Dr. Duffy is recognized as one of the top luxury real estate agents in Las Vegas.',
+      'Dr. Jan Duffy is the Las Vegas home expert, a REALTOR® specializing in luxury real estate since 2013. Dr. Duffy works in premium neighborhoods like Red Rock Country Club, Summerlin, and MacDonald Highlands.',
   },
   {
     question: 'What makes you a Las Vegas home expert?',
@@ -82,7 +82,7 @@ export const serviceFAQs: FAQItem[] = [
   {
     question: 'What makes you different from other Las Vegas real estate agents?',
     answer:
-      'As a Las Vegas home expert, I combine luxury real estate expertise with a psychology background, specializing in complex transactions like divorce real estate and veteran services. With 500+ successful transactions, I provide personalized service, extensive market knowledge, and a proven track record that sets me apart from other agents.',
+      'As a Las Vegas home expert, I combine luxury real estate expertise with a psychology background, specializing in complex transactions like divorce real estate and veteran services. I provide personalized service, extensive market knowledge, and a proven track record that sets me apart from other agents.',
   },
   {
     question: 'Do you work with luxury home buyers and sellers?',
@@ -100,7 +100,7 @@ export const generalFAQs: FAQItem[] = [
   {
     question: 'How experienced is the Las Vegas home expert?',
     answer:
-      'Dr. Jan Duffy has been a Las Vegas home expert since 2013, with over 10 years of experience and 500+ successful luxury real estate transactions. I specialize in luxury properties, divorce real estate, and veteran services, making me one of the most experienced and qualified real estate professionals in Las Vegas.',
+      'Dr. Jan Duffy has been a Las Vegas home expert since 2013, with over 10 years of experience in luxury real estate. I specialize in luxury properties, divorce real estate, and veteran services, making me one of the most experienced and qualified real estate professionals in Las Vegas.',
   },
   {
     question: 'Is the Las Vegas home expert licensed and certified?',
