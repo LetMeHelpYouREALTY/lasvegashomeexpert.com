@@ -260,7 +260,7 @@ const injectEnhancedStructuredData = () => {
     priceRange: '$500K - $5M+',
     yearsInBusiness: 10,
     foundingDate: '2013',
-    award: ['5.0★ on Realtor.com', 'Luxury Home Specialist', 'Veteran Service Recognition'],
+    award: ['4.9★ on Realtor.com (51 reviews, December 2026)', 'Luxury Home Specialist', 'Veteran Service Recognition'],
     serviceType: [
       'Luxury Home Sales',
       'Divorce Real Estate',

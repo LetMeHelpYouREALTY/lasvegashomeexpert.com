@@ -532,8 +532,7 @@ export default function BuyingGuidePage() {
                 Selecting the right neighborhood is crucial when buying a home in Las Vegas. Each
                 area offers unique characteristics, amenities, and lifestyle options. Summerlin,
                 located on the west side of Las Vegas, features master-planned communities with golf
-                courses, parks, and nearby public schools. The area appeals to families and
-                professionals seeking a suburban lifestyle with easy access to the city.
+                courses, parks, and nearby public schools. The area offers a suburban setting with easy access to the city.
               </p>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
                 Henderson, located southeast of Las Vegas, offers a more residential feel with

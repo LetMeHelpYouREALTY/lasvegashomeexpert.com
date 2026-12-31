@@ -197,7 +197,7 @@ export default function LuxuryRealtorPage() {
                 <div className="flex items-start gap-3">
                   <span className="text-2xl text-blue-600">🏆</span>
                   <div>
-                    <h4 className="font-semibold text-slate-800">5.0★ on Realtor.com</h4>
+                    <h4 className="font-semibold text-slate-800">4.9★ on Realtor.com (51 reviews, December 2026)</h4>
                     <p className="text-slate-600">
                       Consistently ranked among Berkshire Hathaway's top performers
                     </p>

@@ -239,11 +239,11 @@ export default function SummerlinHomesPage() {
               </button>
             </div>
 
-            {/* Family Homes */}
+            {/* Larger Homes */}
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-8 shadow-lg">
               <div className="text-center mb-6">
                 <div className="text-6xl mb-4">🏠</div>
-                <h3 className="text-2xl font-bold text-slate-800 mb-2">Family Homes</h3>
+                <h3 className="text-2xl font-bold text-slate-800 mb-2">Larger Homes</h3>
                 <div className="text-3xl font-bold text-green-600 mb-2">$800K - $1.8M</div>
               </div>
               <ul className="space-y-2 text-slate-700 mb-6">
@@ -270,7 +270,7 @@ export default function SummerlinHomesPage() {
                 }
                 className="w-full btn-accent-buyer py-3"
               >
-                View Family Homes
+                View Larger Homes
               </button>
             </div>
           </div>
@@ -524,17 +524,12 @@ export default function SummerlinHomesPage() {
                   Nearby Schools and Parks
                 </h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  Summerlin features nearby public schools that are consistently ranked among Nevada's
-                  best. The community's environment, neighborhoods, and
+                  Summerlin has nearby public schools in the Clark County School District; check zoning with CCSD for any address. The community's environment, neighborhoods, and
                   comprehensive amenities make it a strong choice for buyers seeking luxury living with
-                  amenities. This combination appeals to luxury homebuyers with
-                  children or those planning families.
+                  amenities. Check school zoning with CCSD for any address.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  The community's commitment to education and family services ensures residents have
-                  access to parks, schools, and community centers. This amenity focus combined
-                  with luxury amenities creates an environment that appeals to luxury homebuyers
-                  seeking both lifestyle and family support.
+                  Residents have access to parks, schools, and community centers. These amenities sit alongside luxury homes and golf.
                 </p>
               </div>
             </div>

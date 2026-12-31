@@ -289,17 +289,12 @@ export default function LuxuryHomesSummerlinPage() {
                   Nearby Schools and Parks
                 </h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  Summerlin features nearby public schools that are consistently ranked among Nevada's
-                  best. The community's environment, neighborhoods, and
+                  Summerlin has nearby public schools in the Clark County School District; check zoning with CCSD for any address. The community's environment, neighborhoods, and
                   comprehensive amenities make it a strong choice for buyers seeking luxury living with
-                  amenities. This combination appeals to luxury homebuyers with
-                  children or those planning families.
+                  amenities. Check school zoning with CCSD for any address.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  The community's commitment to education and family services ensures residents have
-                  access to parks, schools, and community centers. This amenity focus combined
-                  with luxury amenities creates an environment that appeals to luxury homebuyers
-                  seeking both lifestyle and family support.
+                  Residents have access to parks, schools, and community centers. These amenities sit alongside luxury homes and golf.
                 </p>
               </div>
             </div>

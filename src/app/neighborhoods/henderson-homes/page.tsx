@@ -406,9 +406,9 @@ export default function HendersonHomesPage() {
                   </p>
                 </div>
                 <div className="bg-white rounded-lg p-6 shadow-md">
-                  <h4 className="font-semibold text-slate-800 mb-2">Family Appeal</h4>
+                  <h4 className="font-semibold text-slate-800 mb-2">Parks and Schools</h4>
                   <p className="text-slate-600">
-                    Nearby public schools and amenities attract high-income families
+                    Nearby public schools (check zoning with CCSD), parks and trails
                   </p>
                 </div>
               </div>
@@ -518,8 +518,7 @@ export default function HendersonHomesPage() {
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 Henderson offers luxury living with a quieter, more residential feel while
-                maintaining easy access to Las Vegas amenities. This established city features
-                master-planned communities, nearby public schools, and strong community infrastructure
+                maintaining easy access to Las Vegas amenities. This city features master-planned communities, nearby public schools, and strong community infrastructure
                 that appeals to luxury homebuyers seeking quality living with master-planned
                 amenities.
               </p>
@@ -548,9 +547,7 @@ export default function HendersonHomesPage() {
                 Why Buy Luxury Homes in Henderson
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
-                Henderson offers luxury homebuyers exceptional value through established
-                neighborhoods, nearby schools, strong appreciation, and community
-                environment. The city's median home price of $1.6 million represents excellent value
+                Henderson offers luxury homebuyers older and newer neighborhoods, nearby schools, and strong appreciation. The city's median home price of $1.6 million represents excellent value
                 for luxury living, while providing access to comprehensive amenities and lifestyle
                 options.
               </p>
@@ -598,17 +595,12 @@ export default function HendersonHomesPage() {
                   Nearby Schools and Parks
                 </h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  Henderson features nearby public schools that are consistently ranked among Nevada's
-                  best. The city's environment, neighborhoods, and
+                  Henderson has nearby public schools in the Clark County School District; check zoning with CCSD for any address. The city's environment, neighborhoods, and
                   comprehensive amenities make it a strong choice for buyers seeking luxury living with
-                  amenities. This combination appeals to luxury homebuyers with
-                  children or those planning families.
+                  amenities. Check school zoning with CCSD for any address.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  The city's commitment to education and family services ensures residents have
-                  access to parks, schools, and community centers. This amenity focus combined
-                  with luxury amenities creates an environment that appeals to luxury homebuyers
-                  seeking both lifestyle and family support.
+                  Residents have access to parks, schools, and community centers. These amenities sit alongside luxury homes and golf.
                 </p>
               </div>
             </div>

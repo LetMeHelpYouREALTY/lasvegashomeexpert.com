@@ -301,7 +301,7 @@ export default function ModernHomesExpertPage() {
                 <div className="text-sm text-slate-600">Median Price</div>
               </div>
               <ul className="space-y-2 text-slate-700 mb-6">
-                <li>• Contemporary family homes</li>
+                <li>• Contemporary 4-bedroom homes</li>
                 <li>• Golf course access</li>
                 <li>• Modern amenities</li>
                 <li>• 12% price appreciation YoY</li>
@@ -414,7 +414,7 @@ export default function ModernHomesExpertPage() {
                 <div className="bg-white rounded-lg p-6 shadow-md">
                   <h4 className="font-semibold text-slate-800 mb-2">Open Living Spaces</h4>
                   <p className="text-slate-600">
-                    Perfect for entertaining and modern family dynamics
+                    Open layouts for entertaining
                   </p>
                 </div>
                 <div className="bg-white rounded-lg p-6 shadow-md">

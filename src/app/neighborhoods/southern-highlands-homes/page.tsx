@@ -171,11 +171,11 @@ export default function SouthernHighlandsPage() {
           </h2>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Luxury Family Homes */}
+            {/* Luxury Larger Homes */}
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-8 shadow-lg">
               <div className="text-center mb-6">
                 <div className="text-6xl mb-4">🏠</div>
-                <h3 className="text-2xl font-bold text-slate-800 mb-2">Luxury Family Homes</h3>
+                <h3 className="text-2xl font-bold text-slate-800 mb-2">Luxury Larger Homes</h3>
                 <div className="text-3xl font-bold text-green-600 mb-2">$800K - $1.5M</div>
               </div>
               <ul className="space-y-2 text-slate-700 mb-6">
@@ -202,7 +202,7 @@ export default function SouthernHighlandsPage() {
                 }
                 className="w-full btn-accent-buyer py-3"
               >
-                View Family Homes
+                View Larger Homes
               </button>
             </div>
 
@@ -303,9 +303,9 @@ export default function SouthernHighlandsPage() {
                   </p>
                 </div>
                 <div className="bg-white rounded-lg p-6 shadow-md">
-                  <h4 className="font-semibold text-slate-800 mb-2">Family Appeal</h4>
+                  <h4 className="font-semibold text-slate-800 mb-2">Parks and Schools</h4>
                   <p className="text-slate-600">
-                    High demand from families seeking nearby public schools and amenities
+                    Nearby public schools (check zoning with CCSD), parks and amenities
                   </p>
                 </div>
               </div>
@@ -329,7 +329,7 @@ export default function SouthernHighlandsPage() {
                 <div className="bg-white rounded-lg p-6 shadow-md">
                   <h4 className="font-semibold text-slate-800 mb-2">Investment Value</h4>
                   <p className="text-slate-600">
-                    Strong appreciation and rental demand from families
+                    Strong appreciation and rental demand
                   </p>
                 </div>
               </div>
@@ -356,9 +356,9 @@ export default function SouthernHighlandsPage() {
 
             <div className="text-center">
               <div className="text-6xl mb-6">🤝</div>
-              <h3 className="text-2xl font-bold text-slate-800 mb-4">Family Focus</h3>
+              <h3 className="text-2xl font-bold text-slate-800 mb-4">Buyer Focus</h3>
               <p className="text-slate-600">
-                Specialized expertise in helping families find their perfect luxury home
+                Specialized expertise in helping buyers find their perfect luxury home
               </p>
             </div>
 
@@ -441,15 +441,11 @@ export default function SouthernHighlandsPage() {
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 Southern Highlands offers luxury living in an environment, with homes
                 averaging $850,000 and featuring access to public schools, parks, and community
-                amenities. This master-planned community provides luxury lifestyle options at more
-                accessible price points, making it attractive to families seeking luxury living with
-                amenities.
+                amenities. This master-planned community provides luxury lifestyle options at more accessible price points.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 The community's location in southwest Las Vegas provides residents with easy access
-                to Las Vegas amenities while maintaining a residential feel. Southern Highlands'
-                master-planned design includes parks, trails, shopping centers, and recreational
-                facilities that support active lifestyles and family living.
+                to Las Vegas amenities while maintaining a residential feel. Southern Highlands' master-planned design includes parks, trails, shopping centers, and recreational facilities.
               </p>
               <h3 className="text-2xl font-bold text-slate-800 mb-6 mt-8">
                 Luxury Homes in Southern Highlands
@@ -458,8 +454,7 @@ export default function SouthernHighlandsPage() {
                 Southern Highlands homes range from $600,000 to over $2 million, featuring quality
                 construction, modern designs, and access to community amenities. Properties
                 typically include 2,500 to 6,000 square feet of living space, private yards, and
-                modern finishes. The community's diverse housing options appeal to families and
-                professionals seeking luxury living at accessible price points.
+                modern finishes. The community's diverse housing options range from townhomes to large estates.
               </p>
             </div>
 
@@ -501,14 +496,10 @@ export default function SouthernHighlandsPage() {
               <div>
                 <h4 className="text-xl font-bold text-slate-800 mb-4">Luxury</h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  Southern Highlands combines luxury living with amenities, creating
-                  an environment that appeals to families seeking luxury lifestyle options. The
-                  community's nearby public schools, parks, and recreational facilities support family
-                  life while providing luxury amenities that enhance quality of life.
+                  Southern Highlands combines luxury homes with parks, trails and golf. The community has nearby public schools (check zoning with CCSD), parks, and recreational facilities.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  This combination of luxury and family-friendliness makes Southern Highlands
-                  attractive to luxury homebuyers with children or those planning families. The
+                  Southern Highlands pairs luxury homes with these parks and recreation facilities. The
                   community's commitment to maintaining high standards and providing comprehensive
                   amenities ensures long-term value and desirability.
                 </p>
@@ -526,10 +517,8 @@ export default function SouthernHighlandsPage() {
                   life.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  The community's amenities support active lifestyles and family living, creating
-                  opportunities for outdoor recreation, social connection, and community engagement.
-                  This comprehensive approach to community development creates exceptional value for
-                  luxury homebuyers seeking both lifestyle and family support.
+                  The community's amenities include parks, trails and recreation facilities for outdoor recreation and community events.
+                  These amenities sit alongside luxury homes and golf.
                 </p>
               </div>
             </div>

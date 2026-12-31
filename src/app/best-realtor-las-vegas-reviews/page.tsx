@@ -18,12 +18,12 @@ export default function BestRealtorReviewsPage() {
           <div className="review-summary bg-white/10 backdrop-blur-sm rounded-lg p-8 border border-white/20 max-w-4xl mx-auto mb-12">
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-5xl font-bold text-amber-400 mb-2">5.0</div>
-                <div className="text-white text-lg">Realtor.com Rating</div>
+                <div className="text-5xl font-bold text-amber-400 mb-2">4.9</div>
+                <div className="text-white text-lg">Realtor.com Rating (Dec 2026)</div>
               </div>
               <div className="text-center">
-                <div className="text-5xl font-bold text-amber-400 mb-2">50</div>
-                <div className="text-white text-lg">Realtor.com Reviews</div>
+                <div className="text-5xl font-bold text-amber-400 mb-2">51</div>
+                <div className="text-white text-lg">Realtor.com Reviews (Dec 2026)</div>
               </div>
               <div className="text-center">
                 <div className="text-5xl font-bold text-amber-400 mb-2">98%</div>
@@ -298,7 +298,7 @@ export default function BestRealtorReviewsPage() {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center">
               <div className="text-6xl mb-6">🏆</div>
-              <h3 className="text-2xl font-bold text-slate-800 mb-4">5.0★ on Realtor.com</h3>
+              <h3 className="text-2xl font-bold text-slate-800 mb-4">4.9★ on Realtor.com (51 reviews, December 2026)</h3>
               <p className="text-slate-600">
                 Consistently ranked among Berkshire Hathaway's top performers with $180M+ in luxury
                 sales
@@ -391,7 +391,7 @@ export default function BestRealtorReviewsPage() {
                 Exceptional Client Satisfaction and Reviews
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
-                Dr. Jan Duffy's 5.0★ rating from 50 Realtor.com reviews demonstrates her
+                Dr. Jan Duffy's 4.9★ rating from 51 Realtor.com reviews (December 2026) demonstrates her
                 commitment to exceptional service and client satisfaction. With 98% of reviews being
                 5-star ratings, Dr. Duffy consistently exceeds client expectations while delivering
                 outstanding results. This exceptional rating reflects her expertise,
@@ -457,7 +457,7 @@ export default function BestRealtorReviewsPage() {
                 </h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
                   Dr. Duffy's commitment to exceptional service and results sets her apart from
-                  other realtors. Her 5.0★ rating from 50 Realtor.com reviews demonstrates consistent
+                  other realtors. Her 4.9★ rating from 51 Realtor.com reviews (December 2026) demonstrates consistent
                   excellence in service delivery. Clients consistently praise her professionalism,
                   market knowledge, and ability to achieve optimal outcomes.
                 </p>

@@ -239,11 +239,11 @@ export default function AnthemHomesPage() {
               </button>
             </div>
 
-            {/* Family Homes */}
+            {/* Larger Homes */}
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-8 shadow-lg">
               <div className="text-center mb-6">
                 <div className="text-6xl mb-4">🏠</div>
-                <h3 className="text-2xl font-bold text-slate-800 mb-2">Family Homes</h3>
+                <h3 className="text-2xl font-bold text-slate-800 mb-2">Larger Homes</h3>
                 <div className="text-3xl font-bold text-green-600 mb-2">$700K - $1.5M</div>
               </div>
               <ul className="space-y-2 text-slate-700 mb-6">
@@ -270,7 +270,7 @@ export default function AnthemHomesPage() {
                 }
                 className="w-full btn-accent-buyer py-3"
               >
-                View Family Homes
+                View Larger Homes
               </button>
             </div>
           </div>
@@ -325,9 +325,9 @@ export default function AnthemHomesPage() {
                   </p>
                 </div>
                 <div className="bg-white rounded-lg p-6 shadow-md">
-                  <h4 className="font-semibold text-slate-800 mb-2">Family Appeal</h4>
+                  <h4 className="font-semibold text-slate-800 mb-2">Parks and Schools</h4>
                   <p className="text-slate-600">
-                    Nearby public schools and amenities attract high-income families
+                    Nearby public schools (check zoning with CCSD), parks and trails
                   </p>
                 </div>
               </div>
@@ -437,16 +437,11 @@ export default function AnthemHomesPage() {
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 Anthem offers luxury living in Henderson with access to master-planned community
-                amenities, golf courses, parks, and world-class facilities. This premier
-                master-planned community features luxury homes designed for families and
-                professionals seeking quality living with comprehensive amenities and
-                parks and community amenities.
+                amenities, golf courses, parks, and world-class facilities. This premier master-planned community features luxury homes with parks and community amenities.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 The community's location in Henderson provides residents with a quieter, more
-                residential feel while maintaining easy access to Las Vegas amenities. Anthem's
-                master-planned design includes parks, trails, shopping centers, and recreational
-                facilities that support active lifestyles and family living.
+                residential feel while maintaining easy access to Las Vegas amenities. Anthem's master-planned design includes parks, trails, shopping centers, and recreational facilities.
               </p>
               <h3 className="text-2xl font-bold text-slate-800 mb-6 mt-8">
                 Luxury Homes in Anthem
@@ -455,8 +450,7 @@ export default function AnthemHomesPage() {
                 Anthem homes range from $700,000 to over $2.5 million, featuring quality
                 construction, modern designs, and access to community amenities. Properties
                 typically include 2,500 to 6,000 square feet of living space, private yards, and
-                modern finishes. The community's luxury homes appeal to families and professionals
-                seeking luxury living with amenities.
+                modern finishes. The community's luxury homes offer larger floor plans and community amenities.
               </p>
             </div>
 
@@ -503,10 +497,8 @@ export default function AnthemHomesPage() {
                   of life.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  The community's amenities support active lifestyles and family living, creating
-                  opportunities for outdoor recreation, social connection, and community engagement.
-                  This comprehensive approach to community development creates exceptional value for
-                  luxury homebuyers seeking both lifestyle and family support.
+                  The community's amenities include parks, trails and recreation facilities for outdoor recreation and community events.
+                  These amenities sit alongside luxury homes and golf.
                 </p>
               </div>
 

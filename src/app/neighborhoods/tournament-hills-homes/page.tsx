@@ -459,8 +459,7 @@ export default function TournamentHillsPage() {
                 Tournament Hills homes range from $1.2 million to over $3 million, featuring quality
                 construction, modern designs, and access to golf course and community amenities.
                 Properties typically include 3,000 to 6,000 square feet of living space, private
-                yards, and modern finishes. The community's luxury homes appeal to families and
-                professionals seeking luxury living with amenities.
+                yards, and modern finishes. The community's luxury homes offer larger floor plans and community amenities.
               </p>
             </div>
 
@@ -521,15 +520,10 @@ export default function TournamentHillsPage() {
                   Luxury Lifestyle
                 </h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  Tournament Hills features amenities including parks, playgrounds,
-                  recreational facilities, and community events that support family life. The
-                  community's commitment to providing amenities while maintaining
-                  luxury standards creates an environment that appeals to luxury homebuyers with
-                  children.
+                  Tournament Hills features amenities including parks, playgrounds, recreational facilities, and community events. These amenities sit alongside luxury homes and golf.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  This combination of luxury and family-friendliness makes Tournament Hills
-                  attractive to luxury homebuyers seeking both lifestyle and family support. The
+                  Tournament Hills pairs luxury homes with these parks and recreation facilities. The
                   community's commitment to maintaining high standards and providing comprehensive
                   amenities ensures long-term value and desirability.
                 </p>

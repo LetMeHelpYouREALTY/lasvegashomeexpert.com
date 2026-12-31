@@ -114,7 +114,7 @@ export default function InvestmentPropertiesPage() {
       avgCapRate: '7.3%',
       appreciation: '+12.1%',
       rentalDemand: 'High',
-      features: 'Mountain views, growing area, family focus',
+      features: 'Mountain views, growing area, parks',
     },
   ];
 

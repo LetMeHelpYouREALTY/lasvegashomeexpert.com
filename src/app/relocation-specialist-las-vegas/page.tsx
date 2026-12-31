@@ -73,20 +73,20 @@ export default function RelocationSpecialistPage() {
       avgPrice: '$480k',
       commute: '20 min to Strip',
       features: 'Nearby schools, parks, community events, growing',
-      description: 'Affordable family community with nearby public schools and amenities',
+      description: 'Master-planned community with nearby public schools, parks and amenities',
     },
     {
       name: 'Green Valley',
       avgPrice: '$420k',
       commute: '25 min to Strip',
-      features: 'Established, safe, shopping, dining, parks',
+      features: 'Mature landscaping, shopping, dining, parks',
       description: 'Community with mature landscaping and amenities',
     },
     {
       name: 'Anthem',
       avgPrice: '$520k',
       commute: '30 min to Strip',
-      features: 'Mountain views, hiking, quiet, family-focused',
+      features: 'Mountain views, hiking, quiet streets',
       description: 'Scenic mountain community with outdoor recreation opportunities',
     },
   ];
@@ -287,7 +287,7 @@ export default function RelocationSpecialistPage() {
           >
             <h2 className="text-4xl font-bold text-primary-900 mb-4">Popular Relocation Areas</h2>
             <p className="text-xl text-neutral-600">
-              Top neighborhoods for families moving to Las Vegas
+              Popular neighborhoods for buyers moving to Las Vegas
             </p>
           </motion.div>
 
@@ -372,7 +372,7 @@ export default function RelocationSpecialistPage() {
             className="text-center mb-12"
           >
             <h2 className="text-4xl font-bold text-primary-900 mb-4">
-              Perfect Homes for Relocating Families
+              Homes for Buyers Relocating to Las Vegas
             </h2>
             <p className="text-xl text-neutral-600">
               Browse properties ideal for buyers moving to Las Vegas
@@ -441,29 +441,24 @@ export default function RelocationSpecialistPage() {
                 Why Relocate to Las Vegas
               </h3>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
-                Las Vegas offers exceptional quality of life for relocating families and
-                professionals, with affordable housing, no state income tax, strong job market, and
-                world-class amenities. The city's master-planned communities provide excellent
-                schools, parks, shopping, and recreation facilities, creating attractive
-                environments for families and professionals seeking a high quality of life.
+                Las Vegas offers relocating buyers affordable housing, no state income tax, strong job market, and
+                world-class amenities. The city's master-planned communities provide nearby schools, parks, shopping, and recreation facilities.
               </p>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
                 The Las Vegas economy continues to diversify beyond tourism, with growing
                 technology, healthcare, finance, and professional services sectors creating stable
                 employment opportunities. This economic growth supports housing demand and property
-                values, making Las Vegas an attractive destination for relocating professionals and
-                families.
+                values, making Las Vegas an attractive destination for relocating buyers.
               </p>
               <h3 className="text-2xl font-bold text-primary-900 mb-6 mt-8">
-                Las Vegas Neighborhoods for Relocating Families
+                Las Vegas Neighborhoods for Relocating Buyers
               </h3>
               <p className="text-lg text-neutral-600 leading-relaxed">
                 Las Vegas offers diverse neighborhoods that appeal to different lifestyles and
                 budgets. Summerlin provides master-planned communities with nearby public schools and
                 amenities. Henderson offers master-planned neighborhoods with strong community
                 infrastructure. Green Valley features older neighborhoods with mature trees
-                and well-maintained properties. Dr. Jan Duffy helps relocating families identify
-                neighborhoods that match their needs and preferences.
+                and well-maintained properties. Dr. Jan Duffy helps relocating buyers identify neighborhoods that match their needs and preferences.
               </p>
             </div>
 

@@ -37,8 +37,7 @@ export default function GreenValleyHomesPage() {
           </div>
 
           <p className="text-xl sm:text-2xl text-slate-300 max-w-4xl mx-auto leading-relaxed">
-            Discover established luxury living in Green Valley. Dr. Jan Duffy specializes in this
-            older community with nearby public schools, parks, and established amenities.
+            Discover luxury living with mature landscaping in Green Valley. Dr. Jan Duffy specializes in this older community with nearby public schools, parks, and long-standing amenities.
           </p>
 
           {/* CTA Buttons */}
@@ -93,7 +92,7 @@ export default function GreenValleyHomesPage() {
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-slate-900 mb-6">Green Valley Properties</h2>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Established luxury homes with mature landscaping and public schools in Henderson
+              Older luxury homes with mature landscaping and public schools in Henderson
             </p>
           </div>
 
@@ -168,11 +167,11 @@ export default function GreenValleyHomesPage() {
           </h2>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Established Luxury Homes */}
+            {/* Older Luxury Homes */}
             <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg p-8 shadow-lg">
               <div className="text-center mb-6">
                 <div className="text-6xl mb-4">🏠</div>
-                <h3 className="text-2xl font-bold text-slate-800 mb-2">Established Luxury</h3>
+                <h3 className="text-2xl font-bold text-slate-800 mb-2">Older Luxury Homes</h3>
                 <div className="text-3xl font-bold text-green-600 mb-2">$600K - $1.2M</div>
               </div>
               <ul className="space-y-2 text-slate-700 mb-6">
@@ -199,7 +198,7 @@ export default function GreenValleyHomesPage() {
                 }
                 className="w-full btn-accent-buyer py-3"
               >
-                View Established Homes
+                View Older Homes
               </button>
             </div>
 
@@ -238,11 +237,11 @@ export default function GreenValleyHomesPage() {
               </button>
             </div>
 
-            {/* Family Homes */}
+            {/* Larger Homes */}
             <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-lg p-8 shadow-lg">
               <div className="text-center mb-6">
                 <div className="text-6xl mb-4">🏘️</div>
-                <h3 className="text-2xl font-bold text-slate-800 mb-2">Family Homes</h3>
+                <h3 className="text-2xl font-bold text-slate-800 mb-2">Larger Homes</h3>
                 <div className="text-3xl font-bold text-green-600 mb-2">$500K - $900K</div>
               </div>
               <ul className="space-y-2 text-slate-700 mb-6">
@@ -269,7 +268,7 @@ export default function GreenValleyHomesPage() {
                 }
                 className="w-full btn-accent-buyer py-3"
               >
-                View Family Homes
+                View Larger Homes
               </button>
             </div>
           </div>
@@ -300,9 +299,9 @@ export default function GreenValleyHomesPage() {
                   </p>
                 </div>
                 <div className="bg-white rounded-lg p-6 shadow-md">
-                  <h4 className="font-semibold text-slate-800 mb-2">Family Appeal</h4>
+                  <h4 className="font-semibold text-slate-800 mb-2">Parks and Schools</h4>
                   <p className="text-slate-600">
-                    High demand from families seeking established schools and amenities
+                    Nearby public schools (check zoning with CCSD), parks and amenities
                   </p>
                 </div>
               </div>
@@ -375,7 +374,7 @@ export default function GreenValleyHomesPage() {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Find Your Green Valley Home?</h2>
           <p className="text-xl mb-8 text-slate-200">
-            Dr. Jan Duffy is your Green Valley specialist. Discover established luxury living today.
+            Dr. Jan Duffy is your Green Valley specialist. Discover Green Valley luxury living today.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button
@@ -432,21 +431,16 @@ export default function GreenValleyHomesPage() {
           <div className="grid md:grid-cols-2 gap-12 mb-12">
             <div>
               <h3 className="text-2xl font-bold text-slate-800 mb-6">
-                Green Valley: Established Luxury Living in Henderson
+                Green Valley: Luxury Living With Mature Landscaping in Henderson
               </h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
-                Green Valley in Henderson offers established luxury living with mature
-                neighborhoods, nearby public schools, and well-maintained properties. This established
-                community features mature trees, well-maintained landscaping, and quality
-                construction that has stood the test of time. The community's established nature
-                creates a sense of permanence and stability that appeals to luxury homebuyers.
+                Green Valley in Henderson offers luxury living with mature
+                neighborhoods, nearby public schools, and well-maintained properties. This community, built over several decades, features mature trees, well-maintained landscaping, and quality
+                construction that has stood the test of time. Many homes sit on mature, landscaped lots.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
                 The community's location in Henderson provides residents with a quieter, more
-                residential feel while maintaining easy access to Las Vegas amenities. Green
-                Valley's established infrastructure, nearby public schools, and strong community
-                character make it attractive to families and professionals seeking luxury living in
-                a mature, older community.
+                residential feel while maintaining easy access to Las Vegas amenities. Green Valley has mature infrastructure, nearby public schools (check zoning with CCSD), and older homes with mature landscaping.
               </p>
               <h3 className="text-2xl font-bold text-slate-800 mb-6 mt-8">
                 Luxury Homes in Green Valley
@@ -455,17 +449,14 @@ export default function GreenValleyHomesPage() {
                 Green Valley homes range from $500,000 to over $2 million, featuring quality
                 construction, mature landscaping, and older neighborhoods. Properties
                 typically include 2,000 to 5,000 square feet of living space, private yards with
-                mature trees, and well-maintained exteriors. The community's established nature
-                provides luxury living at accessible price points.
+                mature trees, and well-maintained exteriors. Older homes with mature landscaping are available at a range of price points.
               </p>
             </div>
 
             <div>
               <h3 className="text-2xl font-bold text-slate-800 mb-6">Why Choose Green Valley</h3>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
-                Green Valley offers luxury homebuyers exceptional value through established
-                neighborhoods, nearby public schools, strong appreciation, and older community
-                character. The community's median price of $750,000 represents excellent value for
+                Green Valley offers luxury homebuyers older neighborhoods with mature landscaping, nearby public schools, and strong appreciation. The community's median price of $750,000 represents excellent value for
                 luxury living, while providing access to established amenities and infrastructure.
               </p>
               <p className="text-lg text-slate-600 leading-relaxed mb-4">
@@ -481,7 +472,7 @@ export default function GreenValleyHomesPage() {
                 Dr. Jan Duffy specializes in Green Valley real estate, with extensive knowledge of
                 the community's older neighborhoods, market conditions, and buyer preferences.
                 Her expertise in Henderson luxury communities enables her to help buyers find
-                properties that match their lifestyle and investment goals in this established
+                properties that match their lifestyle and investment goals in this older
                 luxury community.
               </p>
             </div>
@@ -500,12 +491,10 @@ export default function GreenValleyHomesPage() {
                   Green Valley's older neighborhoods feature mature trees, well-maintained
                   landscaping, and quality construction that has proven its value over time. The
                   community's mature character creates a sense of permanence and stability that
-                  appeals to luxury homebuyers seeking established luxury living.
+                  appeals to luxury homebuyers seeking older homes with mature landscaping.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  This established nature provides luxury living in a mature, well-maintained
-                  environment that appeals to buyers seeking quality construction and established
-                  neighborhoods. The community's commitment to maintaining high standards ensures
+                  Homes here sit in a mature, well-maintained setting with older construction and mature landscaping. The community's commitment to maintaining high standards ensures
                   long-term value and desirability.
                 </p>
               </div>
@@ -515,17 +504,12 @@ export default function GreenValleyHomesPage() {
                   Nearby Schools and Parks
                 </h4>
                 <p className="text-slate-600 leading-relaxed mb-4">
-                  Green Valley features nearby public schools that are consistently ranked among
-                  Nevada's best. The community's environment, neighborhoods,
-                  and established amenities make it ideal for buyers seeking luxury living with
-                  amenities. This combination appeals to luxury homebuyers with
-                  children or those planning families.
+                  Green Valley has nearby public schools in the Clark County School District; check zoning with CCSD for any address. The community's environment, neighborhoods,
+                  and long-standing amenities suit buyers seeking luxury living with
+                  amenities. Check school zoning with CCSD for any address.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
-                  The community's commitment to education and family services ensures residents have
-                  access to parks, schools, and community centers. This amenity focus combined
-                  with luxury amenities creates an environment that appeals to luxury homebuyers
-                  seeking both lifestyle and nearby support in a older community.
+                  Residents have access to parks, schools, and community centers. These amenities sit alongside luxury homes with mature landscaping.
                 </p>
               </div>
             </div>

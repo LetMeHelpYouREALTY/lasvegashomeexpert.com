@@ -500,15 +500,11 @@ export default function SouthernHighlandsPage() {
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
                 Southern Highlands offers luxury living in an environment, with homes
                 averaging $850,000 and featuring access to public schools, parks, and community
-                amenities. This master-planned community provides luxury lifestyle options at more
-                accessible price points, making it attractive to families seeking luxury living with
-                amenities.
+                amenities. This master-planned community provides luxury lifestyle options at more accessible price points.
               </p>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
                 The community's location in southwest Las Vegas provides residents with easy access
-                to Las Vegas amenities while maintaining a residential feel. Southern Highlands'
-                master-planned design includes parks, trails, shopping centers, and recreational
-                facilities that support active lifestyles and family living.
+                to Las Vegas amenities while maintaining a residential feel. Southern Highlands' master-planned design includes parks, trails, shopping centers, and recreational facilities.
               </p>
               <h3 className="text-2xl font-bold text-primary-900 mb-6 mt-8">
                 Luxury Homes in Southern Highlands
@@ -517,8 +513,7 @@ export default function SouthernHighlandsPage() {
                 Southern Highlands homes range from $600,000 to over $2 million, featuring quality
                 construction, modern designs, and access to community amenities. Properties
                 typically include 2,500 to 6,000 square feet of living space, private yards, and
-                modern finishes. The community's diverse housing options appeal to families and
-                professionals seeking luxury living at accessible price points.
+                modern finishes. The community's diverse housing options range from townhomes to large estates.
               </p>
             </div>
 
@@ -562,14 +557,10 @@ export default function SouthernHighlandsPage() {
                   Luxury Living
                 </h4>
                 <p className="text-neutral-600 leading-relaxed mb-4">
-                  Southern Highlands combines luxury living with amenities, creating
-                  an environment that appeals to families seeking luxury lifestyle options. The
-                  community's nearby public schools, parks, and recreational facilities support family
-                  life while providing luxury amenities that enhance quality of life.
+                  Southern Highlands combines luxury homes with parks, trails and golf. The community has nearby public schools (check zoning with CCSD), parks, and recreational facilities.
                 </p>
                 <p className="text-neutral-600 leading-relaxed">
-                  This combination of luxury and family-friendliness makes Southern Highlands
-                  attractive to luxury homebuyers with children or those planning families. The
+                  Southern Highlands pairs luxury homes with these parks and recreation facilities. The
                   community's commitment to maintaining high standards and providing comprehensive
                   amenities ensures long-term value and desirability.
                 </p>
@@ -587,10 +578,8 @@ export default function SouthernHighlandsPage() {
                   life.
                 </p>
                 <p className="text-neutral-600 leading-relaxed">
-                  The community's amenities support active lifestyles and family living, creating
-                  opportunities for outdoor recreation, social connection, and community engagement.
-                  This comprehensive approach to community development creates exceptional value for
-                  luxury homebuyers seeking both lifestyle and family support.
+                  The community's amenities include parks, trails and recreation facilities for outdoor recreation and community events.
+                  These amenities sit alongside luxury homes and golf.
                 </p>
               </div>
             </div>

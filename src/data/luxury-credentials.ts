@@ -77,7 +77,7 @@ export const luxuryCredentials: LuxuryCredential[] = [
   },
   {
     id: 'top-1-percent',
-    title: '5.0★ on Realtor.com',
+    title: '4.9★ on Realtor.com (51 reviews, December 2026)',
     description: 'Consistently ranked in the top 1% of luxury real estate professionals',
     year: '2022-2024',
     category: 'achievement',

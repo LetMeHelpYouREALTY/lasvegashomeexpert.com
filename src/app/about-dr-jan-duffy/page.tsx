@@ -36,7 +36,7 @@ export default function AboutDrJanDuffyPage() {
       year: '2009-2024',
     },
     {
-      achievement: '5.0★ on Realtor.com',
+      achievement: '4.9★ on Realtor.com (51 reviews, December 2026)',
       description: 'Consistently ranked in the top 1% of real estate agents',
       icon: '🏆',
       year: '2024',
@@ -145,7 +145,7 @@ export default function AboutDrJanDuffyPage() {
             <div className="mb-6">
               <div className="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-sm rounded-full px-6 py-3 mb-4">
                 <span className="text-2xl">🏆</span>
-                <span className="font-semibold">5.0★ on Realtor.com</span>
+                <span className="font-semibold">4.9★ on Realtor.com (51 reviews, December 2026)</span>
                 <span className="text-primary-200">|</span>
                 <span className="font-semibold">500+ Families Helped</span>
                 <span className="text-primary-200">|</span>
@@ -173,7 +173,7 @@ export default function AboutDrJanDuffyPage() {
                 </div>
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
-                  <span>5.0★ on Realtor.com</span>
+                  <span>4.9★ on Realtor.com (51 reviews, December 2026)</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <span className="text-accent-success">✓</span>
@@ -539,8 +539,8 @@ export default function AboutDrJanDuffyPage() {
                 producer with Berkshire Hathaway HomeServices Nevada Properties.
               </p>
               <p className="text-lg text-neutral-600 leading-relaxed mb-4">
-                Her success is reflected in client satisfaction, with a 5.0★ rating from 50 Realtor.com
-                reviews. This reputation for excellence is built on delivering
+                Her success is reflected in client satisfaction, with a 4.9★ rating from 51 Realtor.com
+                reviews (December 2026). This reputation for excellence is built on delivering
                 results while providing exceptional service. Clients consistently praise her
                 professionalism, market knowledge, negotiation skills, and personal attention to
                 their needs throughout the buying or selling process.
@@ -678,7 +678,7 @@ export default function AboutDrJanDuffyPage() {
               subsequent transactions because of the positive experience and results achieved.
             </p>
             <p className="text-lg text-neutral-600 leading-relaxed">
-              The 5.0★ rating from 50 Realtor.com reviews reflects the satisfaction of clients who
+              The 4.9★ rating from 51 Realtor.com reviews (December 2026) reflects the satisfaction of clients who
               have worked with Dr. Duffy. These reviews demonstrate her ability to exceed
               expectations while delivering results, whether helping buyers find their dream home or
               sellers achieve maximum value for their properties.
